@@ -31,7 +31,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Python+Developer;React+Frontend+Developer;FastAPI+Developer;Building+AI+Powered+Applications;Exploring+LLMs+%26+RAG;Always+Learning+New+Technologies"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Python+Developer;React+Frontend+Developer;FastAPI+Developer;Building+AI+Powered+Applications;Exploring+LLMs+%26+RAG;Always+Try+To+Learning+New+Technologies"
       alt="Typing animation"
     />
   </a>
