@@ -10,15 +10,11 @@
   AI & Data Science Student | Python Developer | React Developer
 </h3>
 
-<!-- ========================= -->
-<!-- WAVING CAT (original character) -->
-<!-- ========================= -->
-
 <p align="center">
   <img
-    src="./assets/cat-wave.svg"
-    width="420"
-    alt="Animated cat waving hello"
+    src="https://media1.giphy.com/media/xUNd9Ei1xEnlI7I0rC/giphy.gif"
+    width="500"
+    alt="Futuristic coding animation"
   />
 </p>
 
@@ -43,16 +39,20 @@
 
 <p align="center">
   <img
-    src="./assets/cat-chase.svg"
-    width="100%"
-    alt="Animated cat chasing a mouse"
+    src="https://komarev.com/ghpvc/?username=gokulsubash04-bot&label=Profile+Views&color=36BCF7&style=for-the-badge"
+    alt="Profile views"
   />
 </p>
 
+<!-- ========================= -->
+<!-- ARCADE RUNNER -->
+<!-- ========================= -->
+
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=gokulsubash04-bot&label=Profile+Views&color=36BCF7&style=for-the-badge"
-    alt="Profile views"
+    src="./assets/profile-runner.svg"
+    width="100%"
+    alt="Animated arcade runner"
   />
 </p>
 
@@ -134,14 +134,14 @@
 </p>
 
 <!-- ========================= -->
-<!-- CAT CHASE -->
+<!-- RUNNER -->
 <!-- ========================= -->
 
 <p align="center">
   <img
-    src="./assets/cat-chase.svg"
+    src="./assets/profile-runner.svg"
     width="100%"
-    alt="Animated cat chasing a mouse"
+    alt="Animated arcade runner"
   />
 </p>
 
@@ -214,17 +214,16 @@ Building modern applications using:
 </p>
 
 <!-- ========================= -->
-<!-- CAT CHASE -->
+<!-- PROFILE RUNNER -->
 <!-- ========================= -->
 
 <p align="center">
   <img
-    src="./assets/cat-chase.svg"
+    src="./assets/profile-runner.svg"
     width="100%"
-    alt="Animated cat chasing a mouse"
+    alt="Animated arcade runner"
   />
 </p>
-
 # 📫 Connect With Me
 
 <p align="center">
