@@ -1,256 +1,54 @@
-<h1 align="center">
-  Hi
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
-       width="35"
-       alt="wave"/>,
-  I'm Gokul Subash
-</h1>
-
-<h3 align="center">
-  AI & Data Science Student | Python Developer | React Developer
-</h3>
-
 <p align="center">
-  <img
-    src="https://media1.giphy.com/media/xUNd9Ei1xEnlI7I0rC/giphy.gif"
-    width="500"
-    alt="Futuristic coding animation"
-  />
+  <img src="./assets/hero.svg" width="100%" alt="Gokul Subash, AI and Data Science student"/>
 </p>
-
+ 
 <p align="center">
-  <a href="https://github.com/gokulsubash04-bot">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-
-  <a href="mailto:gokulsubash04@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-  </a>
+  <a href="https://github.com/gokulsubash04-bot"><img src="https://img.shields.io/badge/GitHub-gokulsubash04--bot-0A0F1E?style=for-the-badge&logo=github&logoColor=22E3FF&labelColor=0A0F1E&color=22E3FF" alt="GitHub"/></a>
+  <a href="mailto:gokulsubash04@gmail.com"><img src="https://img.shields.io/badge/Email-gokulsubash04-0A0F1E?style=for-the-badge&logo=gmail&logoColor=FF3EA5&labelColor=0A0F1E&color=FF3EA5" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=gokulsubash04-bot&label=Profile+Views&color=8B5CF6&style=for-the-badge&labelColor=0A0F1E" alt="Profile views"/>
 </p>
-
+ 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+ 
+<img src="./assets/h-about.svg" width="100%" alt="about.me"/>
+ 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Python+Developer;React+Frontend+Developer;FastAPI+Developer;Building+AI+Powered+Applications;Exploring+LLMs+%26+RAG;Always+Try+To+Learning+New+Technologies"
-      alt="Typing animation"
-    />
-  </a>
+  <img src="./assets/terminal.svg" width="85%" alt="Terminal describing Gokul"/>
 </p>
-
+ 
+<img src="./assets/h-stack.svg" width="100%" alt="tech.stack"/>
+ 
+<img src="./assets/stack.svg" width="100%" alt="Python, FastAPI, React, Vite, Tailwind, JavaScript, SQL, TensorFlow, OpenCV, Three.js, Spark, Power BI, Docker, Git, Linux"/>
+ 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+ 
+<img src="./assets/h-build.svg" width="100%" alt="featured.builds"/>
+ 
+<img src="./assets/projects.svg" width="100%" alt="Human Digital Twin, 3D Building Navigator, JARVIS Assistant, E-commerce Analytics"/>
+ 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+ 
+<img src="./assets/h-stats.svg" width="100%" alt="github.stats"/>
+ 
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=gokulsubash04-bot&label=Profile+Views&color=36BCF7&style=for-the-badge"
-    alt="Profile views"
-  />
+  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=gokulsubash04-bot&show_icons=true&hide_border=true&bg_color=0A0F1E&title_color=22E3FF&text_color=C9D1E8&icon_color=8B5CF6&ring_color=FF3EA5"/>
+  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulsubash04-bot&layout=compact&hide_border=true&bg_color=0A0F1E&title_color=22E3FF&text_color=C9D1E8"/>
 </p>
-
-<!-- ========================= -->
-<!-- ARCADE RUNNER -->
-<!-- ========================= -->
-
+ 
 <p align="center">
-  <img
-    src="./assets/profile-runner.svg"
-    width="100%"
-    alt="Animated arcade runner"
-  />
+  <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=gokulsubash04-bot&hide_border=true&background=0A0F1E&ring=22E3FF&fire=FF3EA5&currStreakLabel=22E3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1E8&dates=7C88AD"/>
 </p>
-
-<br>
-
-# 👨‍💻 About Me
-
-<table>
-<tr>
-
-<td width="60%">
-
-- 🎓 AI & Data Science student
-- 🤖 Passionate about Artificial Intelligence and Machine Learning
-- 🚀 Building AI-powered applications
-- 🌐 Full-stack development with React and FastAPI
-- 🐍 Python developer
-- 🗄️ Exploring SQL and vector databases
-- 🧠 Learning LLMs, Generative AI and RAG
-- 🎯 Aspiring AI Engineer
-
-</td>
-
-<td width="40%">
-
-<img
-  src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"
-  width="100%"
-  alt="Coding animation"
-/>
-
-</td>
-
-</tr>
-</table>
-
-<!-- ========================= -->
-<!-- RUNNER -->
-<!-- ========================= -->
-
+ 
 <p align="center">
-  <img
-    src="./assets/profile-runner.svg"
-    width="100%"
-    alt="Animated arcade runner"
-  />
+  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulsubash04-bot&bg_color=070B14&color=22E3FF&line=8B5CF6&point=FF3EA5&area=true&area_color=8B5CF6&hide_border=true"/>
 </p>
-
-# 🛠 Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql&theme=dark"/>
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark"/>
-</p>
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark"/>
-</p>
-
-### AI / ML
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark"/>
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux&theme=dark"/>
-</p>
-
-<!-- ========================= -->
-<!-- RUNNER -->
-<!-- ========================= -->
-
+ 
+<img src="./assets/h-connect.svg" width="100%" alt="connect()"/>
+ 
 <p align="center">
-  <img
-    src="./assets/profile-runner.svg"
-    width="100%"
-    alt="Animated arcade runner"
-  />
+  Open to ideas, collaborations and conversations about AI, data and building things.<br/>
+  <a href="mailto:gokulsubash04@gmail.com">gokulsubash04@gmail.com</a>
 </p>
-
-# 🚀 What I'm Building
-
-<table>
-<tr>
-
-<td width="50%">
-
-### 🤖 AI Applications
-
-Building intelligent applications using:
-
-- Python
-- LLMs
-- RAG
-- Vector databases
-- FastAPI
-
-</td>
-
-<td width="50%">
-
-### 🌐 Full Stack
-
-Building modern applications using:
-
-- React
-- Vite
-- Tailwind
-- FastAPI
-- SQL
-
-</td>
-
-</tr>
-</table>
-
-<!-- ========================= -->
-<!-- RUNNER -->
-<!-- ========================= -->
-
-<p align="center">
-  <img
-    src="./assets/profile-runner.svg"
-    width="100%"
-    alt="Animated arcade runner"
-  />
-</p>
-
-<!-- ========================= -->
-<!-- GITHUB ACTIVITY -->
-<!-- ========================= -->
-
-<h2 align="center">📊 GitHub Activity</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=gokulsubash04-bot&show_icons=true&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="GitHub statistics"
-  />
-
-  <img
-    src="https://streak-stats.demolab.com?user=gokulsubash04-bot&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="GitHub streak"
-  />
-</p>
-
-<!-- ========================= -->
-<!-- PROFILE RUNNER -->
-<!-- ========================= -->
-
-<p align="center">
-  <img
-    src="./assets/profile-runner.svg"
-    width="100%"
-    alt="Animated arcade runner"
-  />
-</p>
-# 📫 Connect With Me
-
-<p align="center">
-
-  <a href="mailto:gokulsubash04@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-  </a>
-
-  <a href="https://github.com/gokulsubash04-bot">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-
-</p>
-
-<br>
-
-<p align="center">
-  <b>⭐ Thanks for visiting my profile! ⭐</b>
-</p>
-
-<p align="center">
-  Keep building. Keep learning. Keep experimenting.
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=120&section=footer&animation=twinkling"
-    width="100%"
-  />
-</p>
+ 
+<img src="./assets/footer.svg" width="100%" alt="Keep building. Keep learning. Keep experimenting."/>
+ 
