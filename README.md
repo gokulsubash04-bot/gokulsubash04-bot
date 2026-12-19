@@ -40,14 +40,17 @@
 </p>
  
 <p align="center">
-  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulsubash04-bot&bg_color=070B14&color=22E3FF&line=8B5CF6&point=FF3EA5&area=true&area_color=8B5CF6&hide_border=true"/>
+  <img width="100%" alt="Contribution calendar" src="https://ghchart.rshah.org/22E3FF/gokulsubash04-bot"/>
 </p>
  
 <img src="./assets/h-connect.svg" width="100%" alt="connect()"/>
  
+<img src="./assets/connect-msg.svg" width="100%" alt="Open to ideas, collaborations and conversations about AI, data and building things."/>
+ 
 <p align="center">
-  Open to ideas, collaborations and conversations about AI, data and building things.<br/>
-  <a href="mailto:gokulsubash04@gmail.com">gokulsubash04@gmail.com</a>
+  <a href="mailto:gokulsubash04@gmail.com"><img src="./assets/btn-email.svg" height="64" alt="Email gokulsubash04@gmail.com"/></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/gokulsubash04-bot"><img src="./assets/btn-github.svg" height="64" alt="GitHub gokulsubash04-bot"/></a>
 </p>
  
 <img src="./assets/footer.svg" width="100%" alt="Keep building. Keep learning. Keep experimenting."/>
