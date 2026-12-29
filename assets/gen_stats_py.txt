@@ -1,0 +1,61 @@
+"""Generates assets/stats.svg and assets/langs.svg from the GitHub API.
+Run by .github/workflows/stats.yml (daily) or locally: python scripts/gen_stats.py"""
+import json, os, urllib.request
+
+USER = os.environ.get("GH_USER", "gokulsubash04-bot")
+TOKEN = os.environ.get("GITHUB_TOKEN")
+CY, VI, MA, AM, BG, BG2, LINE, TXT, MUTE = "#22E3FF", "#8B5CF6", "#FF3EA5", "#FFB547", "#070B14", "#0D1226", "#1F2A48", "#C9D1E8", "#7C88AD"
+MONO = "'JetBrains Mono','Fira Code','SF Mono',Consolas,Menlo,monospace"
+LANG_COL = {"Python": "#3B82F6", "JavaScript": "#FFB547", "TypeScript": "#38BDF8", "HTML": "#FF6B4A", "CSS": "#8B5CF6", "Jupyter Notebook": "#FF8A3D",
+            "Java": "#F97316", "C++": "#FF3EA5", "C": "#7C88AD", "SQL": "#10D9A0", "Shell": "#4ADE80"}
+FALLBACK = ["#22E3FF", "#8B5CF6", "#FF3EA5", "#FFB547", "#10D9A0", "#38BDF8"]
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "profile-stats", "Accept": "application/vnd.github+json"})
+    if TOKEN: req.add_header("Authorization", f"Bearer {TOKEN}")
+    with urllib.request.urlopen(req, timeout=30) as r: return json.load(r)
+
+user = get(f"https://api.github.com/users/{USER}")
+repos, page = [], 1
+while True:
+    batch = get(f"https://api.github.com/users/{USER}/repos?per_page=100&page={page}&type=owner")
+    repos += batch
+    if len(batch) < 100: break
+    page += 1
+own = [r for r in repos if not r["fork"]]
+stars = sum(r["stargazers_count"] for r in own); forks = sum(r["forks_count"] for r in own)
+langs = {}
+for r in own:
+    try:
+        for k, v in get(r["languages_url"]).items(): langs[k] = langs.get(k, 0) + v
+    except Exception: pass
+top = sorted(langs.items(), key=lambda kv: -kv[1])[:6]; total = sum(v for _, v in top) or 1
+esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;")
+DEFS = f'<defs><linearGradient id="cf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BG2}"/><stop offset="1" stop-color="{BG}"/></linearGradient></defs>'
+def frame(col, title, body, w=590, h=190, dur=8):
+    per = 2 * (w + h)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w+2} {h+2}" width="{w+2}" height="{h+2}" role="img" aria-label="{esc(title)}">{DEFS}'
+            f'<rect x="1" y="1" width="{w}" height="{h}" rx="16" fill="url(#cf)" stroke="{LINE}" stroke-width="1.5"/>'
+            f'<rect x="1" y="1" width="{w}" height="{h}" rx="16" fill="none" stroke="{col}" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="170 {per-170}"><animate attributeName="stroke-dashoffset" values="0;-{per}" dur="{dur}s" repeatCount="indefinite"/></rect>'
+            f'<text x="30" y="42" font-family="{MONO}" font-size="20" font-weight="800" fill="#fff">{esc(title)}</text>{body}</svg>')
+
+tiles = [("repositories", len(own), CY), ("stars earned", stars, AM), ("forks", forks, VI), ("followers", user["followers"], MA)]
+b = ""
+for i, (lab, val, col) in enumerate(tiles):
+    x, y = 30 + (i % 2) * 280, 88 + (i // 2) * 52
+    b += (f'<circle cx="{x+4}" cy="{y-10}" r="4" fill="{col}"><animate attributeName="opacity" values="1;.3;1" dur="{2+i*.4:.1f}s" repeatCount="indefinite"/></circle>'
+          f'<text x="{x+20}" y="{y}" font-family="{MONO}" font-size="30" font-weight="800" fill="{col}">{val}</text>'
+          f'<text x="{x+20}" y="{y+20}" font-family="{MONO}" font-size="13" fill="{MUTE}">{lab}</text>')
+open("assets/stats.svg", "w").write(frame(CY, "// overview", b))
+
+b = f'<defs><clipPath id="rv"><rect x="30" y="58" width="0" height="20"><animate attributeName="width" from="0" to="530" dur="1.6s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath></defs><g clip-path="url(#rv)">'
+x = 30.0; leg = ""
+for i, (name, v) in enumerate(top):
+    col = LANG_COL.get(name, FALLBACK[i % len(FALLBACK)]); w = 530 * v / total
+    b += f'<rect x="{x:.1f}" y="58" width="{max(w-2,1):.1f}" height="20" rx="4" fill="{col}"/>'; x += w
+    lx, ly = 30 + (i % 2) * 280, 112 + (i // 2) * 24
+    leg += (f'<circle cx="{lx+5}" cy="{ly-5}" r="5" fill="{col}"/><text x="{lx+20}" y="{ly}" font-family="{MONO}" font-size="14" fill="{TXT}">{esc(name)}</text>'
+            f'<text x="{lx+250}" y="{ly}" text-anchor="end" font-family="{MONO}" font-size="14" fill="{MUTE}">{100*v/total:.1f}%</text>')
+if not top: leg = f'<text x="30" y="112" font-family="{MONO}" font-size="14" fill="{MUTE}">no language data yet</text>'
+open("assets/langs.svg", "w").write(frame(VI, "// top languages", b + "</g>" + leg, dur=10))
+print("repos", len(own), "stars", stars, "followers", user["followers"], "langs", top)
